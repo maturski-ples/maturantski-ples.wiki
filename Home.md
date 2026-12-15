@@ -1,22 +1,15 @@
-# Maturantski ples – spletna prijava
+# Maturantski ples
 
-Spletna aplikacija za prijavo dijakov na maturantski ples (QR koda → obrazec → administracija za organizatorje).
+Spletna aplikacija za prijavo dijakov na maturantski ples.
 
-**Novi člani:** najprej preberite [[Prvi koraki|Prvi-koraki]].
-
-## Strani
-
-- [[Opis projekta|Opis-projekta]] – kaj delamo in zakaj
-- [[Specifikacija|Specifikacija]] – funkcionalnosti in obseg
-- [[Arhitektura|Arhitektura]] – zgradba sistema in baza
-- [[Načrt dela|Nacrt-dela]] – sprinti, mejniki, poročila
-- [[Vloge članov|Vloge-clanov]] – kdo je kaj
+- [[Prvi koraki|Prvi-koraki]] (najprej preberi to)
+- [[Opis projekta|Opis-projekta]]
+- [[Specifikacija|Specifikacija]]
+- [[Arhitektura|Arhitektura]]
+- [[Načrt dela|Nacrt-dela]]
+- [[Vloge članov|Vloge-clanov]]
 - [[Navodila za razvijalce|Navodila-za-razvijalce]]
 - [[Navodila za uporabnike|Navodila-za-uporabnike]]
 - [[Tedenska poročila|Tedenska-porocila]]
-- [[Zapisniki sestankov|Zapisniki-sestankov]]
 
-## Povezave
-
-- Naloge in plan: zavihek **Projects** v organizaciji
-- Komunikacija: Discord skupina projekta
+Naloge so v Projects, dogovarjamo se na Discordu.

@@ -1,19 +1,19 @@
 # Načrt dela
 
-Vse naloge so v **Projects** (pogledi Board, Tabela, Roadmap in Trenutni sprint). Tukaj je pregled.
+Vse naloge so v Projects.
 
 ## Sprinti
 
-Sprint se konča na dan poročila (sreda).
-
-| Sprint | Datum | Cilj | Poročilo |
+| Sprint | Datum | Kaj delamo | Poročilo |
 | --- | --- | --- | --- |
-| Sprint 0 – Postavitev | 15.–16. 12. | infrastruktura, vloge, specifikacija | sreda 16. 12. |
-| Sprint 1 – Osnova | 17.–23. 12. | baza, Docker, obrazec za prijavo | sreda 23. 12. |
-| Sprint 2 – MVP | 24. 12.–6. 1. | administracija, statistika, izvoz, rok in kapaciteta (praznik, 30. 12. ni poročila) | sreda 6. 1. |
-| Sprint 3 – Zaključek | 7.–13. 1. | testiranje, popravki, dokumentacija, poročilo, predstavitev | oddaja 13. 1. |
+| Sprint 0 - Postavitev | 15. 12. - 16. 12. 2026 | GitHub, vloge, specifikacija | 16. 12. 2026 |
+| Sprint 1 - Osnova | 17. 12. - 23. 12. 2026 | baza, Docker, obrazec | 23. 12. 2026 |
+| Sprint 2 - MVP | 24. 12. 2026 - 6. 1. 2027 | administracija, statistika, izvoz | 6. 1. 2027 |
+| Sprint 3 - Zaključek | 7. 1. - 13. 1. 2027 | testiranje, popravki, poročilo, predstavitev | oddaja 13. 1. 2027 |
 
-## Mejniki (Milestones)
+30. 12. ni poročila.
+
+## Mejniki
 
 | Mejnik | Rok |
 | --- | --- |
@@ -22,7 +22,7 @@ Sprint se konča na dan poročila (sreda).
 | M3 Administracija (MVP) | 6. 1. 2027 |
 | M4 Oddaja projekta | 13. 1. 2027 |
 
-## Razčlenitev dela (WBS)
+## WBS
 
 1. Infrastruktura projekta
 2. Specifikacija in zasnova
@@ -32,10 +32,3 @@ Sprint se konča na dan poročila (sreda).
 6. Administracija
 7. Testiranje
 8. Dokumentacija in oddaja
-
-Vsak del je v Projectu velika naloga (epic) z manjšimi podnalogami (sub-issues), ki imajo odgovorno osebo, oceno v urah, sprint ter začetek in rok.
-
-## Sestanki
-
-- Kratek sestanek enkrat na teden (dogovor v Discordu), zapisnik v [[Zapisniki sestankov|Zapisniki-sestankov]].
-- Do torka zvečer vsak napiše svoj del tedenskega poročila.

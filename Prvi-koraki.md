@@ -1,32 +1,26 @@
 # Prvi koraki
 
-Če še nisi delal z Gitom, GitHubom ali Dockerjem, pojdi lepo po vrsti. Če se kje zatakne, vprašaj v Discordu.
+Če se kje zatakne, napiši na Discord.
 
-## 1. Računi in povabilo
+## 1. GitHub
 
-1. Naredi račun na github.com (če ga še nimaš) in pošlji svoje uporabniško ime vodji projekta.
-2. Sprejmi povabilo v organizacijo (pride na email ali na github.com/notifications).
+Naredi račun na github.com, pošlji uporabniško ime vodji in sprejmi povabilo (pride na email).
 
-## 2. Namesti programe
+## 2. Programi
 
-| Program | Windows | Linux |
-| --- | --- | --- |
-| Git | git-scm.com/download/win | paket `git` |
-| Docker | Docker Desktop (docker.com) | paketa `docker` in `docker-compose`, nato `sudo systemctl enable --now docker` |
-| Urejevalnik | VS Code ali kaj drugega | VS Code, Zed … |
+Rabiš Git, Docker in urejevalnik (npr. VS Code).
 
-Na Windows po namestitvi Docker Desktop ponovno zaženi računalnik in odpri Docker Desktop, da teče v ozadju.
+- Windows: Git z git-scm.com in Docker Desktop. Docker Desktop mora biti odprt, ko delaš.
+- Linux: paketi `git`, `docker` in `docker-compose`, potem `sudo systemctl enable --now docker`
 
-Nastavi Git (enkrat):
+Nastavi ime in isti email kot na GitHubu:
 
 ```
 git config --global user.name "Ime Priimek"
 git config --global user.email "tvoj@email.com"
 ```
 
-Email naj bo isti kot na GitHubu, da se commiti pravilno pripišejo tebi (to rabimo za poročilo).
-
-## 3. Prenesi projekt in ga zaženi
+## 3. Zagon projekta
 
 ```
 git clone https://github.com/maturski-ples/maturantski-ples.git
@@ -35,31 +29,24 @@ cp .env.example .env
 docker compose up --build
 ```
 
-Odpri http://localhost:5000. Če piše "Aplikacija teče", je vse v redu. Ustaviš s `Ctrl+C`.
+Odpri http://localhost:5000. Ustaviš s `Ctrl+C`.
 
-Pri `git push` GitHub ne sprejme gesla. Uporabi GitHub Desktop, VS Code prijavo ali `gh auth login` (GitHub CLI).
+Če `git push` ne sprejme gesla, se prijavi z `gh auth login` ali preko VS Code.
 
-## 4. Prvi Pull Request (vaja)
+## 4. Prvi Pull Request
 
-1. Na tabli v Projects najdi nalogo **"Prvi PR: dodaj se v docs/ekipa.md"** in se dodaj kot Assignee.
-2. Naredi vejo:
-   ```
-   git checkout -b docs/ime-priimek
-   ```
-3. V datoteko `docs/ekipa.md` dodaj vrstico s svojim imenom, GitHub imenom in vlogo.
-4. Commit in push:
+1. Naredi vejo: `git checkout -b docs/ime-priimek`
+2. V `docs/ekipa.md` dodaj vrstico s svojim imenom, GitHub imenom in vlogo.
+3. Pošlji na GitHub:
    ```
    git add docs/ekipa.md
    git commit -m "docs: dodan clan Ime Priimek"
    git push -u origin docs/ime-priimek
    ```
-5. Na GitHubu klikni **Compare & pull request**, napiši kratek opis in prosi nekoga za pregled.
+4. Na GitHubu klikni Compare & pull request in prosi nekoga za pregled.
 
-Ko to narediš, znaš vse, kar rabiš za ostale naloge. Pravila so v `CONTRIBUTING.md`.
+## 5. Delo na nalogi
 
-## 5. Kako delam na nalogi
-
-1. Projects → izberi nalogo za trenutni sprint, ki ima tvoje področje (label).
-2. Dodaj se kot Assignee, Status → In Progress.
-3. Veja, delo, commit, push, PR (`Closes #številka`).
-4. Status → In Review, ko PR odobrijo in se združi, gre naloga sama v Done.
+1. V Projects izberi nalogo, dodaj se kot Assignee in daj status na In Progress.
+2. Naredi vejo, commitaj in odpri PR. V opis napiši `Closes #številka`.
+3. Status daj na In Review. Ko se PR združi, gre naloga sama v Done.

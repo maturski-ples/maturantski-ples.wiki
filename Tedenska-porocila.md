@@ -1,34 +1,42 @@
 # Tedenska poročila
 
-Oddaja vsako sredo (razen 30. 12.). Do torka zvečer vsak dopiše svoj del. Pri vsaki stvari dodaj številko naloge ali PR (npr. #12).
+Vsak do torka zvečer napiše, kaj je naredil, in doda številko naloge (npr. #12).
 
-## Poročilo 1 – sreda 16. 12. 2026 (Sprint 0)
+## 16. 12. 2026
 
-**Kaj smo naredili kot skupina:**
-
-- 
-
-**Po članih:**
-
-| Član | Kaj je naredil | Naloge / PR |
+| Član | Kaj je naredil | Naloge |
 | --- | --- | --- |
-| Dejan Djukanović | | |
+| Dejan | | |
+| Maruša | | |
+| Luka | | |
+| | | |
+| | | |
 | | | |
 
-**Težave in rešitve:**
+Težave:
 
-- 
+## 23. 12. 2026
 
-**Plan za naslednji teden:**
+| Član | Kaj je naredil | Naloge |
+| --- | --- | --- |
+| Dejan | | |
+| Maruša | | |
+| Luka | | |
+| | | |
+| | | |
+| | | |
 
-- 
+Težave:
 
-## Poročilo 2 – sreda 23. 12. 2026 (Sprint 1)
+## 6. 1. 2027
 
-(isto kot zgoraj)
+| Član | Kaj je naredil | Naloge |
+| --- | --- | --- |
+| Dejan | | |
+| Maruša | | |
+| Luka | | |
+| | | |
+| | | |
+| | | |
 
-## Poročilo 3 – sreda 6. 1. 2027 (Sprint 2)
-
-(isto kot zgoraj)
-
-## Zaključek – sreda 13. 1. 2027 (oddaja)
+Težave:

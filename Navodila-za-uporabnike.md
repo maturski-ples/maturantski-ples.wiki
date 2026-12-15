@@ -1,19 +1,15 @@
 # Navodila za uporabnike
 
-(Dopolnimo v Sprintu 3, ko so strani narejene. Dodamo zaslonske posnetke.)
+Osnutek, slike dodamo, ko bodo strani narejene.
 
-## Za dijake
+## Dijak
 
-1. Skeniraj QR kodo na plakatu ali odpri povezavo.
-2. Izpolni obrazec: ime, priimek, email, razred, število oseb, prehrana.
-3. Klikni **Oddaj prijavo**. Prikaže se potrditev.
+1. Skeniraj QR kodo.
+2. Izpolni obrazec in klikni Oddaj prijavo.
+3. Pokaže se potrditev.
 
-## Za organizatorje
+## Organizator
 
-1. Prijava na `/admin/login`.
-2. Seznam prijav, filter po razredu in iskanje.
-3. Statistika.
-4. Izvoz v CSV.
-5. Urejanje in brisanje prijave.
-6. Nastavitve: rok prijave in največje število oseb.
-7. QR koda za tiskanje.
+1. Prijavi se na `/admin/login`.
+2. Na seznamu lahko filtriraš po razredu, iščeš, urejaš in brišeš prijave.
+3. Na voljo so še statistika, izvoz v CSV, QR koda za tiskanje in nastavitve (rok, največje število oseb).
