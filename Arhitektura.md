@@ -32,11 +32,16 @@ V `docker-compose.yml` so tri storitve: `web` (port 5000), `db` in `adminer` (po
 | priimek | text |
 | email | text, unikaten |
 | razred | text |
-| st_oseb | integer, 1-4 |
-| prehrana | text |
+| st_oseb | integer, 1-11 |
+| st_vegetarijansko | integer, privzeto 0 |
+| st_vegansko | integer, privzeto 0 |
+| st_brez_glutena | integer, privzeto 0 |
+| st_brez_laktoze | integer, privzeto 0 |
 | alergije | text, ni obvezno |
 | opombe | text, ni obvezno |
 | ustvarjeno | timestamp |
+
+Običajnih menijev ne shranjujemo, to je st_oseb minus posebni obroki.
 
 **admin**: id, uporabnisko_ime (unikatno), geslo_hash
 
