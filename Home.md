@@ -6,6 +6,7 @@ Spletna aplikacija za prijavo dijakov na maturantski ples.
 - [[Opis projekta|Opis-projekta]]
 - [[Specifikacija|Specifikacija]]
 - [[Arhitektura|Arhitektura]]
+- [[Skice strani|Skice-strani]]
 - [[Načrt dela|Nacrt-dela]]
 - [[Vloge članov|Vloge-clanov]]
 - [[Navodila za razvijalce|Navodila-za-razvijalce]]
