@@ -5,10 +5,10 @@ Must je obvezno, Should naredimo, če bo čas.
 ## Prijava dijaka (Must)
 
 - QR koda odpre obrazec
-- polja: ime, priimek, email, razred (seznam), število oseb (1-4), prehrana, alergije, opombe
-- prehrana: brez posebnosti, vegetarijansko, vegansko, brez glutena, brez laktoze
+- polja: ime, priimek, email, razred (seznam), število oseb (1-11), prehrana, alergije, opombe
+- prehrana: koliko oseb rabi vegetarijanski, veganski, brez glutena ali brez laktoze obrok, ostali dobijo običajni meni
 - alergije in opombe niso obvezne
-- preverimo obvezna polja, email in število oseb
+- preverimo obvezna polja, email, število oseb in da ni več posebnih obrokov kot oseb
 - z enim emailom je možna samo ena prijava
 - po oddaji se pokaže potrditev s podatki
 
