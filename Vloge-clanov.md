@@ -4,7 +4,7 @@ Nas je 6. Da ne bi bili vsi na istem delu, ima vsaka vloga omejitev.
 
 | Vloga | Največ članov | Odgovoren za | Član(i) |
 | --- | --- | --- | --- |
-| Vodja projekta | 1 | plan, Project tabla, sestanki, tedenska poročila, končno poročilo, predstavitev, pregled PR | Dejan Djukanović (@Darkzziie) |
+| Vodja projekta | 1 | plan, Project tabla, sestanki, tedenska poročila, končno poročilo, predstavitev, pregled PR | Dejan Djukanović |
 | Backend razvijalec | 2 | Flask: prijava, validacija, QR koda, admin prijava, statistika, izvoz, urejanje, rok in kapaciteta | |
 | Frontend razvijalec | 1 | HTML in Bootstrap: obrazec, potrditev, admin strani, izgled na telefonu | Maruša |
 | Skrbnik podatkovne baze | 1 | podatkovni model, tabele, testni podatki, pomoč pri poizvedbah | Luka Brumec |
