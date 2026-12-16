@@ -4,6 +4,7 @@
 | --- | --- | --- | --- |
 | Vodja projekta | 1 | plan, sestanki, poročila, pregled PR | Dejan |
 | Backend razvijalec | 2 | prijava, validacija, QR koda, admin, statistika, izvoz | Bogdan |
+| Backend razvijalec | 2 | QR koda, admin prijava, seznam, urejanje in brisanje  | Rok |
 | Frontend razvijalec | 1 | obrazec, admin strani, izgled na telefonu | Maruša |
 | Skrbnik podatkovne baze | 1 | podatkovni model, tabele, testni podatki | Luka |
 | DevOps in tester | 1 | Docker, GitHub Actions, testi | Matija |
