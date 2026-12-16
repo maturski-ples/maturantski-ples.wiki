@@ -2,10 +2,10 @@
 
 | Vloga | Mest | Naloge | Član |
 | --- | --- | --- | --- |
-| Vodja projekta | 1 | plan, sestanki, poročila, pregled PR | Dejan Djukanović |
+| Vodja projekta | 1 | plan, sestanki, poročila, pregled PR | Dejan |
 | Backend razvijalec | 2 | prijava, validacija, QR koda, admin, statistika, izvoz | |
 | Frontend razvijalec | 1 | obrazec, admin strani, izgled na telefonu | Maruša |
-| Skrbnik podatkovne baze | 1 | podatkovni model, tabele, testni podatki | Luka Brumec |
+| Skrbnik podatkovne baze | 1 | podatkovni model, tabele, testni podatki | Luka |
 | DevOps in tester | 1 | Docker, GitHub Actions, testi | |
 
 Vlogo izbereš v Issues (New issue, Izbira vloge), potem pa še v Teams klikneš Request to join.
