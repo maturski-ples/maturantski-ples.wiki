@@ -23,6 +23,8 @@ V `docker-compose.yml` so tri storitve: `web` (port 5000), `db` in `adminer` (po
 
 ## Podatkovni model (osnutek)
 
+<img width="366" height="372" alt="ER_Maturantski" src="https://github.com/user-attachments/assets/312656c4-8879-44bc-96ae-22e1098a8ed3" />
+
 **prijava**
 
 | Polje | Tip |
