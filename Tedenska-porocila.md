@@ -22,7 +22,7 @@ Težave:
 | Dejan | | |
 | Maruša | | |
 | Luka | | |
-| Rok | | |
+| Rok |Dodal sem generiranje QR-kode za prijavo na maturantski ples, jo prikazal na začetni strani (index.html) in ustvaril ločeno stran /qr z naslovom in QR-kodo za tiskanje. Uredil sem nastavitev QR_BASE_URL v .env, da je mogoče določiti naslov za QR-kodo, nato pa spremembe posodobil na veji feature/qr-koda in jo uskladil z najnovejšo vejo main. | #28 |
 | Bogdan | | |
 | Matija | | |
 
